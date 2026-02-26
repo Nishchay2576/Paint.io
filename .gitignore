@@ -1,0 +1,16 @@
+# Vivado junk
+vivado.log
+vivado.jou
+*.str
+.Xil/
+
+# Generated Project Folders
+project_2.runs/
+project_2.cache/
+project_2.hw/
+project_2.ip_user_files/
+project_2.sim/
+
+# Backup files
+*.backup
+*.backup.jou
